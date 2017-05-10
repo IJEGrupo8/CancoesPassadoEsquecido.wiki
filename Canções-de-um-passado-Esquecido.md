@@ -1,2 +1,2 @@
 Diagrama de classe
-![](http://wikilegis.labhackercd.net/static/img/logo-full.png)
+![diagrama de classe](https://raw.githubusercontent.com/wiki/IJEGrupo8/CancoesPassadoEsquecido/images/classe.png)
